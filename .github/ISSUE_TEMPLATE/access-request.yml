@@ -1,0 +1,40 @@
+name: Access request / درخواست دسترسی
+description: Ask for a demo, a pilot or a code review
+title: "[Access] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        This issue is public. Please leave out phone numbers and company secrets.
+        این درخواست عمومی است. شماره‌ی تلفن و اطلاعات محرمانه ننویسید.
+  - type: input
+    id: who
+    attributes:
+      label: Who are you? / معرفی کوتاه
+      placeholder: Name, role, company or university
+    validations:
+      required: true
+  - type: dropdown
+    id: need
+    attributes:
+      label: What do you need? / چه می‌خواهید؟
+      options:
+        - Live demo / دیدن دمو
+        - Pilot with my store data / اجرای آزمایشی با داده‌ی فروشگاه من
+        - Code review / بررسی کد
+        - Something else / مورد دیگر
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: What will you use it for? / برای چه کاری؟
+    validations:
+      required: true
+  - type: checkboxes
+    id: terms
+    attributes:
+      label: Terms / شرط‌ها
+      options:
+        - label: I will use the access only for this purpose and will not share it. / فقط برای همین کار استفاده می‌کنم و دسترسی را به کسی نمی‌دهم.
+          required: true
